@@ -1,0 +1,125 @@
+/* OCR Application Styles */
+
+/* Dark blue gradient background for the application */
+body {
+  background: linear-gradient(135deg, #1a2a6c, #0c2461, #192a56);
+  background-attachment: fixed;
+  color: #f8f9fa;
+}
+
+/* Custom styles beyond Bootstrap */
+.ocr-container {
+  max-width: 1200px;
+  min-height: 80vh;
+}
+
+/* Image preview styles */
+.image-preview {
+  max-width: 100%;
+  max-height: 400px;
+  display: none;  /* Hidden by default */
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Processing spinner styles */
+.processing-spinner {
+  display: none;  /* Hidden by default */
+  margin: 20px 0;
+}
+
+.processing-spinner p {
+  margin-top: 10px;
+  color: #6c757d;
+}
+
+/* Drop zone styles */
+.drop-zone {
+  border: 2px dashed #6c757d;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.drop-zone:hover {
+  border-color: #0d6efd;
+}
+
+.drop-zone-text {
+  color: #6c757d;
+}
+
+/* Result container styles */
+#result-container {
+  display: none;  /* Hidden by default */
+}
+
+/* Error alert styles */
+#error-alert {
+  display: none;  /* Hidden by default */
+}
+
+/* Highlight text styles */
+.highlight-text {
+  background-color: rgba(13, 110, 253, 0.1);
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+/* Stats container styles */
+.stats-container {
+  font-size: 0.9rem;
+}
+
+.preprocessing-info {
+  font-style: italic;
+}
+
+/* OCR text styles */
+.ocr-text {
+  background-color: #2b3035;
+  border: 1px solid #495057;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: monospace;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #e9ecef;
+}
+
+/* Footer stats styles */
+.stats-wrapper {
+  font-size: 0.9rem;
+}
+
+.stat-item {
+  margin-bottom: 5px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .drop-zone {
+    padding: 20px;
+  }
+  
+  .image-preview {
+    max-height: 300px;
+  }
+}
+
+/* Auto-detect button styling */
+.auto-detect-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+/* Transition effects for language detection */
+.btn-outline-secondary, .btn-success, .btn-danger {
+  transition: all 0.3s ease;
+}
